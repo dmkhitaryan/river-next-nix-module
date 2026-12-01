@@ -15,13 +15,13 @@ let
 in
 stdenv.mkDerivation (finalAttrs: {
   pname = "channel";
-  version = "unstable-2026-11-20";
+  version = "unstable-2026-11-28";
 
   src = fetchFromCodeberg {
     owner = "Sivecano";
     repo = "channel";
-    rev = "885a8440a6bd77a625a4f6e731fea4075f819331";
-    hash = "sha256-oqfJW/RtkscZkflcwtwHljJkRDzoCsj+7T04hk2BGuE=";
+    rev = "c23e422e91827dfc48698d1d409bb6d786121760";
+    hash = "sha256-CjbCk7Z8KCIcSwDN1tLsgVNtIBXnYhWGdK+NuHdAVgA=";
   };
 
   deps = callPackage ./build.zig.zon.nix { };

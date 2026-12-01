@@ -15,13 +15,13 @@
 }:
 stdenv.mkDerivation (finalAttrs: {
   pname = "weave";
-  version = "unstable-2026-11-22";
+  version = "unstable-2026-11-29";
 
   src = fetchFromCodeberg {
     owner = "natthias";
     repo = "weave";
-    rev = "6b0fad0c76b4f35f06268b5604dd49237f475075";
-    hash = "sha256-pVjJabjRb+63BFR92lqarBs+/Ephen6EJEe4WJC/6Oo=";
+    rev = "3e1c6ac1b0b55fe3374f6ba898d7909b483da4df";
+    hash = "sha256-KVPkG/zVBYBQB9KYW//enA37ZAnJDUiRv9pGkw4ckIA=";
   };
 
   nativeBuildInputs = [

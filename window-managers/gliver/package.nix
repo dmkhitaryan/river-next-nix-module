@@ -16,13 +16,13 @@
 }:
 stdenv.mkDerivation (finalAttrs: {
   pname = "gliver";
-  version = "unstable-2026-11-12";
+  version = "unstable-2026-11-30";
 
   src = fetchFromCodeberg {
     owner = "ebeem";
     repo = "gliver";
-    rev = "ff31171b9c1e89fe2a602ec9d8f603d274adc549";
-    hash = "sha256-V2nIDBuv6aF3YqK3CPoBYPa2ImEerwrswQ7a/vdySqo=";
+    rev = "900cc66af8de6a1fb788ee99719fd453d8fee7bb";
+    hash = "sha256-iJPEC3jycC9qEfEyFJ59sDmmfviieyLMYnVThgQrC4s=";
   };
 
   nativeBuildInputs = [

@@ -17,13 +17,13 @@ let
 in
 stdenv.mkDerivation (finalAttrs: {
   pname = "rhine";
-  version = "unstable-2026-11-24";
+  version = "unstable-2026-11-29";
 
   src = fetchFromCodeberg {
     owner = "Sivecano";
     repo = "rhine";
-    rev = "32860d4d9064c17b4f8e905a877bbe9cd031d6c1";
-    hash = "sha256-4Q8Huf/hgs/1acLJNhV77uFspoDSwlLHihZnW2/frR0=";
+    rev = "6bb751dc4f25b451deb17e300dba88c068e2e080";
+    hash = "sha256-xo5YFUKMGzfKGJRQMCHYIXSi1bAQdj3nD20Rz42D7po=";
   };
 
   deps = callPackage ./build.zig.zon.nix { };
