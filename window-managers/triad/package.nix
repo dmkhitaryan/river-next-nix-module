@@ -10,13 +10,13 @@
 
 buildNimPackage (finalAttrs: {
   pname = "triad";
-  version = "unstable-2026-11-29";
+  version = "unstable-2026-12-05";
 
   src = fetchFromGitHub {
     owner = "greenm01";
     repo = "triad";
-    rev = "f4509626bfaebd6cda050c5f1c37fcaaacbda0d4";
-    hash = "sha256-jCFvDgAj/zdHg5VWoM3tcc7rQwIsrBYnk2BJXyFmHt8=";
+    rev = "570995e189df0ff35b25ddeeb2e92fbc9786f4ad";
+    hash = "sha256-9qVZssjEOoM5rqCIUxGndwke/sl/0Q0DhZgHr+J+BQQ=";
   };
 
   lockFile = ./triad-nim-lock.json;

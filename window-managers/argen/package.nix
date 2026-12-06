@@ -17,13 +17,13 @@
 }:
 stdenv.mkDerivation (finalAttrs: {
   pname = "argen";
-  version = "unstable-2026-11-10";
+  version = "unstable-2026-12-05";
 
   src = fetchFromCodeberg {
     owner = "pkap";
     repo = "argen";
-    rev = "a272dbc0b246d29203b2ea38b017682a939599c6";
-    hash = "sha256-46vkwDi99JQtloa5oZGe7yzhCOvXbTtDoENHDNBGGAA=";
+    rev = "b9863e6451bb5cd05f49e5fe303cfd3213bfa7ad";
+    hash = "sha256-QYiXMRCep0pvbkUl4hLk7tiwkK6kmGzna4ZuQUUIX2Q=";
   };
 
   deps = callPackage ./build.zig.zon.nix {};

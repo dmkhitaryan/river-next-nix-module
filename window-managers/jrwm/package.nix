@@ -14,13 +14,13 @@
 
 stdenv.mkDerivation (finalAttrs: {
   pname = "jrwm";
-  version = "unstable-2026-09-10";
+  version = "unstable-2026-12-06";
 
   src = fetchFromGitHub {
     owner = "jpco";
     repo = "jrwm";
-    rev = "34fb62735c8e5df2f55464f5cb3befaf22924fc4";
-    hash = "sha256-oO6oqUra9Y30Thuhw6zrCM1ENOkbm008cAdV7Pg9bSE=";
+    rev = "e29aaaef86b8a25a42e96d64576fd4131b66f067";
+    hash = "sha256-QWgfJL2RC7QFBAgPATDLwk0SdiR9ekyw/cmuQJNY0QU=";
   };
 
   nativeBuildInputs = [

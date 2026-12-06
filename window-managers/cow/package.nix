@@ -24,13 +24,13 @@
 }:
 stdenv.mkDerivation (finalAttrs: {
   pname = "cow";
-  version = "unstable-2026-11-25";
+  version = "unstable-2026-12-04";
 
   src = fetchFromCodeberg {
     owner = "cow-wm";
     repo = "cow";
-    rev = "cbe7e0292bd919e98e67d518f61f760f0f1d50b0";
-    hash = "sha256-dQvgWy5UjRZmXBi1tF3oX/0YUwZk2L6yl/TrRO4aLc8=";
+    rev = "1b4a8fb4b4c5035a926fb111e7e1dd8c483c23d4";
+    hash = "sha256-aSMALBEjM+zekU0z+FnSW2gTOQ+AF09+vzJsMeBrjUs=";
   };
 
   nativeBuildInputs = [

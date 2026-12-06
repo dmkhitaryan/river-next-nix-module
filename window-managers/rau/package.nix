@@ -11,13 +11,13 @@
 let
   rau-el = emacs-pgtk.pkgs.trivialBuild {
     pname = "rau";
-    version = "unstable-2026-11-29";
+    version = "unstable-2026-12-06";
 
     src = fetchFromGitHub {
       owner = "thkoch2001";
       repo = "rau";
-      rev = "d1613025218fcaa1ebcb9cf5ddcdbaf64bd1494e";
-      hash = "sha256-kNC88Uga2s+mQ+ISWHbxYj/S83gG9TxJBhHBLjFxE3k=";
+      rev = "5bce5bfacfa43d75ac09aaa8bddba6a6b71f41f9";
+      hash = "sha256-DoZYu/wzklOv4ZXJvC7rTtcnOn3nAsfHZrE4BwY+hw0=";
     };
 
     packageRequires = [ emacs-pgtk.pkgs.lgr ];
