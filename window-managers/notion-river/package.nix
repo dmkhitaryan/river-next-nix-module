@@ -11,16 +11,16 @@
 }:
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "notion-river";
-  version = "0.8.2";
+  version = "0.8.3";
 
   src = fetchFromGitHub {
     owner = "Marenz";
     repo = "notion-river";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-8tr6Zkh3Z3z8elTo7A5PoGhTIazFWFrilshJGSB5kBk=";
+    hash = "sha256-wnlYGi+XDQSgeLfRzJjXrF8Njj1vWiTHHspn2JakTdA=";
   };
 
-  cargoHash = "sha256-+kg03vS1eITDhcBv4tHeL2y+eyU3TNYK4fctL9kx9/s=";
+  cargoHash = "sha256-/TDU125HDfqzR2aCegUexn+ulCKg7jBKNEGOQ6/HpvI=";
 
   nativeBuildInputs = [
     pkg-config
