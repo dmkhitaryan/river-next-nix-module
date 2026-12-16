@@ -14,13 +14,13 @@
 }:
 stdenv.mkDerivation (finalAttrs: {
   pname = "rill";
-  version = "unstable-2026-12-01";
+  version = "unstable-2026-12-07";
 
   src = fetchFromCodeberg {
     owner = "lzj15";
     repo = "rill";
-    rev = "d45feefe3c85eceb0b5cb1e3372bffe607508401";
-    hash = "sha256-p6NFkIHhgPcPl69hLNcT+VrwL38Rflf7itc76eWnr1E=";
+    rev = "bc96e73ca16d7845acf381a1bc78c91a3274d35e";
+    hash = "sha256-3ZqbbWdxtx7JWOy0WV55Kb2HsZiI7hiVRaAQAYj0PiQ=";
   };
 
   deps = callPackage ./build.zig.zon.nix {};

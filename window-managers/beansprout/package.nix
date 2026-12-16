@@ -16,13 +16,13 @@
 }:
 stdenv.mkDerivation (finalAttrs: {
   pname = "beansprout";
-  version = "unstable-2026-12-04";
+  version = "unstable-2026-12-15";
 
   src = fetchFromCodeberg {
     owner = "beansprout";
     repo = "beansprout";
-    rev = "260466dfe28887be4594cbb551bb9e172e22cc15";
-    hash = "sha256-F4OzOI4F4Qi6V2Ouka9wJKhB2rVFNK9rOGYcOouDDlc=";
+    rev = "d29ef86e6ec82750a3ee989f383921b489a144f1";
+    hash = "sha256-80jHSZkLF517NFL3/JeGSnJlz3wlyrAFZnlmBsccV74=";
   };
 
   deps = callPackage ./build.zig.zon.nix {};

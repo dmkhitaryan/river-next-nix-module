@@ -11,16 +11,16 @@
 }:
 rustPlatform.buildRustPackage {
   pname = "notion-river";
-  version = "unstable-2026-11-18";
+  version = "unstable-2026-12-14";
 
   src = fetchFromGitHub {
     owner = "Marenz";
     repo = "notion-river";
-    rev = "9876700614ad8c43188cba45c106e17b4d546a06";
-    hash = "sha256-8tr6Zkh3Z3z8elTo7A5PoGhTIazFWFrilshJGSB5kBk=";
+    rev = "5610cfb4b96787dd865be7d1cd2eaf894a45a6fc";
+    hash = "sha256-op6zgWJoXpzXnqWDQ7InoCxMzaMgoex4aQv7rfyZLbo=";
   };
 
-  cargoHash = "sha256-+kg03vS1eITDhcBv4tHeL2y+eyU3TNYK4fctL9kx9/s=";
+  cargoHash = "sha256-/TDU125HDfqzR2aCegUexn+ulCKg7jBKNEGOQ6/HpvI=";
 
   checkFlags = [
     "--skip=focus::tests::wm_integration::test_wm_focus_follows_pointer_to_empty_frame"

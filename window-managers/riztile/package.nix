@@ -13,13 +13,13 @@
 
 stdenv.mkDerivation (finalAttrs: {
   pname = "riztile";
-  version = "unstable-2026-11-15";
+  version = "unstable-2026-11-20";
 
   src = fetchFromCodeberg {
     owner = "abhinaya-aryal";
     repo = "riztile";
-    rev = "c0beee471ef750c7fe30350633413fb76b9d7533";
-    hash = "sha256-qUSZGuX9PSNL0iurOHjq/YUxZ95xTh2ZuM7crjGtoe0=";
+    rev = "3946f013627a28cd410f55019db528abf4400b96";
+    hash = "sha256-3igJIcR759hEaJ9q0KWzvvnSmqZdA5NvWEa0BmNHnvM=";
   };
 
   deps = callPackage ./build.zig.zon.nix { };
