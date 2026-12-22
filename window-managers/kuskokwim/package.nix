@@ -10,15 +10,15 @@
 
 python3Packages.buildPythonPackage (finalAttrs: {
   pname = "kuskokwim";
-  version = "unstable-2026-07-29";
+  version = "unstable-2026-12-22";
 
   pyproject = true;
 
   src = fetchFromCodeberg {
     owner = "ricci";
     repo = "kuskokwim";
-    rev = "2b559f2bf85d5c53276b0299e766191a04d5d7eb";
-    hash = "sha256-4DxWNWLOTKcw21NUOHRLDhaEsd9T+dN4kScIljdVhgg=";
+    rev = "66d6727bc81235dec75faffe76ae568afe463161";
+    hash = "sha256-c6Jnl8MfCGDAv2HLXXBAKGqjYqipeNttpiXSN3XsRw4=";
   };
 
   build-system = [

@@ -11,7 +11,7 @@
 
 buildGoModule (finalAttrs: {
   pname = "weir";
-  version = "unstable-2026-09-16";
+  version = "unstable-2026-12-20";
   subPackages = [
     "cmd/weir"
     "cmd/weirctl"
@@ -21,8 +21,8 @@ buildGoModule (finalAttrs: {
   src = fetchFromGitHub {
     owner = "psanford";
     repo = "weir";
-    rev = "0d112a8b8c41f02babc35a595ed476f15fc7ebf6";
-    hash = "sha256-kox++N+plpZa9qJiAlebZ6KK8bCCwy0TdjXEU/8sE0g=";
+    rev = "758b2064091077f6b56f5cba68cd9a9c214b7c5f";
+    hash = "sha256-a6zFbAl86dvScJJI2FUEaMfVbRB5Znr2OIaMnOZSa+0=";
   };
 
   vendorHash = null;

@@ -16,13 +16,13 @@ let
 in
 rustPlatform.buildRustPackage {
   pname = "rrwm";
-  version = "unstable-2026-10-13";
+  version = "unstable-2026-12-17";
 
   src = fetchFromGitHub {
     owner = "cap153";
     repo = "rrwm";
-    rev = "7e4d93e97ca7f9917fb762df811af2a5f6dfc6d7";
-    hash = "sha256-m3Q5OeMMst643wbO6lmXEw8sNKH9spI/semqROyKHcc=";
+    rev = "ce0bfe12ecd958872cfc48cfc17021373b09dd8b";
+    hash = "sha256-6MlvXMiTRv7HLCWP5D3cS8VZAkabbYfN6p+VRIJrb7g=";
   };
 
   cargoHash = "sha256-Iu4dzo9i9kPkEQ/z9NOiCT2VOescb58hQ6NAAd7TlyI=";

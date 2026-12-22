@@ -23,14 +23,14 @@
 }:
 stdenv.mkDerivation (finalAttrs: {
   pname = "river-next";
-  version = "unstable-2026-12-12";
+  version = "unstable-2026-12-18";
   outputs = ["out"] ++ lib.optionals withManpages ["man"];
 
   src = fetchFromCodeberg {
     owner = "river";
     repo = "river";
-    rev = "55ce3a1b44adc674d26b09c01da7ea139b178093";
-    hash = "sha256-gwKy5QX2ofpy/l2V5IuWnZP4quM2181WCkCqc5z2z2Q=";
+    rev = "2ea74a2d8263030ea6df2d774e5967ffbab72d19";
+    hash = "sha256-Kk/Hw/USeySdhXWJLdNjoCr0xcCr7+/QjjdLXO0/WEw=";
   };
 
   deps = callPackage ./build.zig.zon.nix {};
